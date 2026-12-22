@@ -1,0 +1,8 @@
+resource "aws_instance" "example" {
+  ami           = ami-0x7x6dh6555sk99
+  instance_type = "t3.large"
+
+  tags = {
+    Name = "HelloWorld"
+  }
+}
